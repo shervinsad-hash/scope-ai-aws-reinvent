@@ -8,7 +8,8 @@ I'm here on behalf of Knowit. Below are the sessions I've reserved (11 sessions 
 |---|---|---|
 | 8:30–10:30 AM | Designing the AWS Secure Research Environment | Wynn/Encore |
 | 12:00–1:00 PM | Right compute, right time, right price | MGM Grand |
-| 1:00–3:00 PM | Streamlining claims processing with AWS Quick | Caesars Palace |
+| 1:00 PM | **Switched to:** TNC211 – AWS Partner: Agentic AI workflows for business users on AWS Quick ([notes](sessions/2026-11-30-tnc211-agentic-ai-workflows-aws-quick.md)) | Partner Bootcamp |
+| ~~1:00–3:00 PM~~ | ~~Streamlining claims processing with AWS Quick~~ | ~~Caesars Palace~~ |
 | 3:30–5:30 PM | Build hybrid data planes for government GenAI pipelines | Wynn/Encore |
 
 Also: the OpenAI x AWS Innovation Lab at the Venetian today (see [day 1 notes](day-1-2026-11-30.md)).
