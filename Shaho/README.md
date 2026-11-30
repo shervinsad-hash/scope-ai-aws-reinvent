@@ -1,0 +1,5 @@
+# Shaho
+
+My notes and photos from AWS re:Invent 2026.
+
+- [Day 1 – Monday, November 30](day-1-2026-11-30.md): OpenAI x AWS Innovation Labs, a talk on code checks vs model judgment, and the venue
