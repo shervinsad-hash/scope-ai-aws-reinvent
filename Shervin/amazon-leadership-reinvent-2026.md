@@ -39,6 +39,29 @@ The early operating principles in the slides were to make working knowledge expl
 
 Leaders need to plan time for quality checks, assign a reviewer, and give that person the authority to return or pause work when the evidence is weak.
 
+## Building an AI transformation portfolio
+
+### 1. Place the bet where the outcome is constrained
+
+Name the customer, business, or operational outcome and follow a recent case to see where progress slows. For Portfolio IQ, the outcome is an accurate, advisor-approved brief ready before the client meeting. Ask an associate to walk through a review where they had to chase down a figure. Track hands-on work and waiting time separately. If repeated comparison and verification are the constraint, test a source-linked holdings comparison. If fresh data or advisor availability is the constraint, test earlier exception routing or a clearer evidence view for sign-off.
+
+### 2. Change the conditions around the work
+
+Let the work teach you what to build. Follow a real case and ask what the person needed to know, which records they used, how they verified those records, and who they depended on to finish.
+
+| Level | What to establish |
+|---|---|
+| Individual contribution | Specify what people frame, decide, verify, and own, and which tasks they can delegate. For Portfolio IQ, the associate resolves exceptions and the advisor approves the brief. |
+| Team workflow | Specify who gathers inputs, handles exceptions, corrects source data, and approves the brief. Check the reviewers’ capacity and agree on a fallback when evidence is incomplete. |
+| System conditions | Establish the relevant policy context, trusted records and their dates, access permissions, quality checks, and escalation path. For Maya’s fictional review, a stale ETF price makes the reported 67% equity exposure provisional. The workflow needs the source date, the firm’s rule, and a named person who can obtain a corrected price. |
+
+### 3. Use evidence to decide the next investment
+
+- **Define success before the experiment.** For the Portfolio IQ pilot, the proposed target is a 30% reduction in median preparation time and zero missed material exceptions in the agreed cases. Track elapsed time through advisor approval, hands-on effort by role, corrections, and the approval queue.
+- **Establish the baseline and evidence standard.** Measure the current workflow on comparable cases, including cases with stale or missing data. Ask the advisor to agree on what counts as a material exception. A few walkthroughs can identify a constraint. Expansion calls for representative cases and evidence that the team can handle the expected review load.
+- **Run, observe, and decide.** **Continue** when the early signal is promising and more evidence is needed. **Adapt** when the work exposes a different constraint or a broken handoff. **Scale** when the pilot meets its agreed targets and the team can sustain review quality and capacity. **Stop** when the constraint persists or the cost and effort outweigh the benefit.
+- **Capture and share the learning.** Record the baseline, experiment, results, decision, and what would make the team revisit it. Share the note and turn recurring failures into checks or regression cases.
+
 ## Practices Scope AI could test
 
 1. **Set the mission and give the team autonomy within it.** Use Scope AI’s ambition, intelligence, and trust lens. Ask the people doing the work what they want to achieve, which parts of the current process serve a purpose, and what they worry about losing. Agree on the outcome, the decision owner, and when to escalate. Let the team choose how to test improvements.
