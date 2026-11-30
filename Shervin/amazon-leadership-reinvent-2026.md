@@ -36,6 +36,7 @@ The early operating principles in the slides were to make working knowledge expl
 - **Team.** Organize around the outcome and make each handoff clear, including who reviews and who steps in when work stalls.
 - **Value delivery.** Measure when the customer or next team receives usable work. Time spent waiting for review counts toward that outcome.
 - **AI context.** Make the goal, instructions, relevant knowledge, quality criteria, and boundaries clear enough for others to use and check.
+- **Systems.** Capture improvements in a form other teams can reuse. Give someone ownership of the shared workflow, examples, and checks so the improvement persists.
 
 Leaders need to plan time for quality checks, assign a reviewer, and give that person the authority to return or pause work when the evidence is weak.
 
@@ -77,3 +78,12 @@ Treat the first pilot as **AI native**. The agent compares holdings, retrieves p
 An illustrative baseline of 30 minutes compared with 21 minutes represents a 30% reduction. Check whether the associate saved time while the advisor took on extra review. Compare quality on the agreed test cases before expanding. Use measured throughput, review effort, and recovery performance before counting agents as dependable capacity. [Portfolio IQ business plan](scope-ai-portfolio/business-plan.md)
 
 **Measure review capacity alongside delivery time.** Track elapsed time from intake to an approved brief, active review and correction time by role, and how long drafts wait for sign-off. If drafts arrive faster and the approval queue grows, check where reviewers need more time, clearer evidence, or tighter limits on what the agent handles.
+
+### What to do Monday morning
+
+For Scope AI, start with a short walkthrough of one recent portfolio review with the associate who prepared it and the advisor who approved it. Use a sanitized example and leave with four decisions.
+
+1. **Name the outcome and owner.** Get an accurate brief approved before the client meeting. Confirm who owns the review and who can approve it.
+2. **Pick one bottleneck.** Trace where time went from intake to sign-off. If tracing figures across exports repeatedly delays the review, test a source-linked comparison. Agree up front on the timing baseline and what counts as a material exception.
+3. **Give the team and agent the context to run the test.** Write down the relevant firm policy, source and as-of dates, what the agent may retrieve, and when it hands the work back. Reserve time for the associate’s checks and the advisor’s judgment.
+4. **Make useful changes repeatable.** At the next review, decide whether to keep or adjust the test. If it helped, save the workflow instructions, a sanitized example, and its verification checks in the shared playbook. Name who keeps them current. If it fell short, record what happened and where a future team should start.
