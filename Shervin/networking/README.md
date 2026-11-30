@@ -2,6 +2,8 @@
 
 Use this alongside [Shervin’s attendance plan](../reinvent-2026-plan.md). Before a session or booth visit, choose one thing you’re curious about. Afterward, remember one thing the other person cared about and do what you offered.
 
+Business card · [Print PDF](Scope-AI-Business-Card.pdf) · [Phone PNG](Scope-AI-Business-Card.png)
+
 ## VIBE in conversation
 
 These are the working meanings from our VIBE discussions. A conversation can move between them. Let the other person’s interest and follow-through guide what happens next.
