@@ -22,3 +22,5 @@ November 30–December 4, 2026 · Las Vegas · Session times are local.
 ## Follow-up targets
 
 Aim for one reproducible lab run, one Portfolio IQ demo, five advisor or operations conversations, two follow-up meetings, and a clear Activate next action. The [Portfolio IQ business plan](scope-ai-portfolio/business-plan.md) records the pilot offer, milestones, and questions for AWS.
+
+Use the [networking and social-skills guide](networking/README.md) for VIBE conversation prompts, booth practice, and follow-up examples.
