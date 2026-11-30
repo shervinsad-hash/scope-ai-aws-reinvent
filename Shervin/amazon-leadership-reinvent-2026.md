@@ -30,6 +30,15 @@ Start with the mission and work backward from the outcome. Use the three models 
 
 The early operating principles in the slides were to make working knowledge explicit and usable, give humans responsibility for intent and judgment, set clear conditions for what agents can do, make recurring work and decisions repeatable, and make failures visible with a clear path to recovery. Draw the scope around work the team can verify and sustain. Treat these as starting principles that can improve as teams learn.
 
+### Emerging patterns for AI-enabled work
+
+- **Individual.** Give a person ownership of the result and responsibility for judgments the agent cannot resolve.
+- **Team.** Organize around the outcome and make each handoff clear, including who reviews and who steps in when work stalls.
+- **Value delivery.** Measure when the customer or next team receives usable work. Time spent waiting for review counts toward that outcome.
+- **AI context.** Make the goal, instructions, relevant knowledge, quality criteria, and boundaries clear enough for others to use and check.
+
+Leaders need to plan time for quality checks, assign a reviewer, and give that person the authority to return or pause work when the evidence is weak.
+
 ## Practices Scope AI could test
 
 1. **Set the mission and give the team autonomy within it.** Use Scope AI’s ambition, intelligence, and trust lens. Ask the people doing the work what they want to achieve, which parts of the current process serve a purpose, and what they worry about losing. Agree on the outcome, the decision owner, and when to escalate. Let the team choose how to test improvements.
@@ -43,3 +52,5 @@ The early operating principles in the slides were to make working knowledge expl
 Treat the first pilot as **AI native**. The agent compares holdings, retrieves permitted evidence, and drafts a brief. The associate verifies uncertain figures. The advisor owns approval. When a stale price makes Maya Patel’s fictional 67% equity exposure provisional, show the source date, flag the issue for the associate, and let the team finish through its existing process if needed.
 
 An illustrative baseline of 30 minutes compared with 21 minutes represents a 30% reduction. Check whether the associate saved time while the advisor took on extra review. Compare quality on the agreed test cases before expanding. Use measured throughput, review effort, and recovery performance before counting agents as dependable capacity. [Portfolio IQ business plan](scope-ai-portfolio/business-plan.md)
+
+**Measure review capacity alongside delivery time.** Track elapsed time from intake to an approved brief, active review and correction time by role, and how long drafts wait for sign-off. If drafts arrive faster and the approval queue grows, check where reviewers need more time, clearer evidence, or tighter limits on what the agent handles.
