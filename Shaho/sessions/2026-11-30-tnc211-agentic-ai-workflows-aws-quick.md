@@ -91,6 +91,33 @@ Do the modules in order, because Agents builds on what you create in Spaces and 
 
 ![Before you start](../photos/sessions/aws-quick/07-before-you-start.jpg)
 
+### The other way in: the participant portal
+
+There's also a portal route, where you don't need an AWS account or the console at all:
+
+1. Open the workshop portal URL and enter the event password (ask me, they're not in this repo)
+2. Choose **Request Quick login** to get your own username
+3. Either install AWS Quick on your machine, or choose **Launch cloud desktop**, which sets up AWS Quick and Chrome for you in 3–5 minutes
+4. Open AWS Quick, choose **Continue with SSO** and sign in with what the portal shows
+
+Every portal login gets its own connector login, so your tickets, time off and emails stay separate from everyone else's.
+
+### What the workshop guide covers
+
+The full guide is at [catalog.workshops.aws/amazon-quick-suite-workshop](https://catalog.workshops.aws/amazon-quick-suite-workshop):
+
+- **Getting started:** get a login, sign in, download the materials, find your way around (including the Customize hub)
+- **Chat:** ask questions, follow-ups and web search, then upload a document and ask about it
+- **Spaces:** create "HR – Company Policies" and "HR – Operations", upload documents, ask across both, then edit, share and manage them
+- **Connect your APIs:** add the HR API from an OpenAPI spec with OAuth sign-in, review the tools, share the connector, use it in chat and **approve a write action**
+- **Build your own agents:** build one from a description (setup questions → draft → test → publish) or start from scratch in the editor and link the connector yourself
+- **Building Apps:** a survey management app with data, permissions and an AI survey assistant (~50 minutes)
+- **AI & BI with Quick Sight:** upload a CSV, import it into SPICE and build a dashboard
+
+The sample data is all made up for "AnyCompany": an employee handbook, leave policy, onboarding checklist, performance review guidelines, an employee CSV, applicant tracker, helpdesk requests, job descriptions, and an interview recording with its transcript and scorecard.
+
+The connector step stood out to me: a write action (opening a ticket, requesting time off) needs your approval before it runs. That's the human-in-the-loop part, the same idea as the approval step in Portfolio IQ.
+
 ## Why it matters for Knowit
 
 Quick is a no-code agent and automation platform aimed squarely at business users, with partners doing the rollout, governance and custom agents. That makes it a likely consulting offer. It's also worth comparing with our Power Platform work (Power Apps + Power Automate), since it covers the same ground on AWS.
