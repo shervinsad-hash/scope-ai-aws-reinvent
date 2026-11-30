@@ -26,7 +26,7 @@ So:
 
 ## About the Innovation Lab
 
-The OpenAI x AWS lab (INV301-S: build autonomous agents and run AI-powered AppSec on Bedrock) is listed for **Monday, November 30 only**, 8:00 AM–5:30 PM. It may not run on Tuesday. The Innovation Labs hall itself (Ballroom F) also has theater talks with other sponsors. Go and see what's on that day, and ask at the entrance which labs are open.
+The OpenAI x AWS lab (INV301-S: build autonomous agents and run AI-powered AppSec on Bedrock) is listed for **Monday, November 30 only**, 8:00 AM–5:30 PM. It may not run on Tuesday. The hall itself (Ballroom F) has several partner labs, though. On Monday there was also a Vercel x AWS lab where you build an eve agent on Bedrock, which needs a Vercel account. There are theater talks too. Go and see what's on that day, and ask at the entrance which labs are open.
 
 If the OpenAI lab is gone, the closest substitutes are the OpenAI booth talks and the 1:30 session.
 
